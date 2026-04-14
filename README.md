@@ -19,15 +19,15 @@
 🌱 **Currently Learning & Practicing**  
 - Machine Learning  
 - Deep Learning  
-- Natural Language Processing  
 - Image Processing  
-- Mathematics  
+- Building SaaS Products
+- Automation Tools  
 
 👯 **Opportunities**  
 - Open to **internships, projects, and learning opportunities** in AI/ML
 
 💬 **Ask Me About**  
-- AI, ML, NLP, or anything tech-related — always happy to help!
+- AI, ML, or anything tech-related — always happy to help!
 
 ---
 
